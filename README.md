@@ -19,6 +19,8 @@
   <img src="https://github-readme-streak-stats-eight.vercel.app/?user=destrivate&theme=radical" alt="GitHub Streak" width="97%" />
 </p>
 
+---
+
 ## 📫 Contacts
 
 [![Discord](https://skillicons.dev/icons?i=discord)](https://discord.gg/destrivate)
