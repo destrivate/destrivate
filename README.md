@@ -4,8 +4,6 @@
   </a>
 </p>
 
----
-
 ## 🧰 My stack
 [![My stack](https://skillicons.dev/icons?i=c,python,bash)](https://skillicons.dev)
 ## 📖 Instruments , Os and DB
