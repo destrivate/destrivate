@@ -21,9 +21,3 @@
 
 [![Discord](https://skillicons.dev/icons?i=discord)](https://discord.gg/destrivate)
 [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/destrivate)
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=destrivate&style=flat-square&color=blue" alt="Profile views" />
-</p>
