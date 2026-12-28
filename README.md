@@ -5,7 +5,7 @@
 </p>
 
 ## 🧰 My stack
-[![My stack](https://skillicons.dev/icons?i=c,c#,python)](https://skillicons.dev)
+[![My stack](https://skillicons.dev/icons?i=c,cs,python)](https://skillicons.dev)
 ## 📖 Instruments , Os and DB
 [![Instruments](https://skillicons.dev/icons?i=postgresql,git,vim,docker,arch,linux,bash,windows)](https://skillicons.dev)
 
