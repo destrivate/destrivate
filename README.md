@@ -9,8 +9,6 @@
 ## 📖 Instruments , Os and DB
 [![Instruments](https://skillicons.dev/icons?i=postgresql,git,vim,docker,arch,linux,bash,windows)](https://skillicons.dev)
 
----
-
 ## 📊 GitHub statistics
 
 <p align="center">
