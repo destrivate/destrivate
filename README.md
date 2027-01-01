@@ -19,4 +19,3 @@
 ## 📫 Contacts
 
 [![Discord](https://skillicons.dev/icons?i=discord)](https://discord.gg/destrivate)
-[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/destrivate)
